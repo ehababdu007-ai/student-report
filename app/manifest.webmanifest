@@ -1,0 +1,23 @@
+{
+  "name": "منصة الأستاذ محمد شحاتة",
+  "short_name": "منصة شحاتة",
+  "description": "متابعة الطلاب، رصد الدرجات، التقارير ولوح الشرف",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f2a4a",
+  "theme_color": "#0f2a4a",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "بوابة الطالب", "short_name": "الطالب", "url": "./?open=student", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "مركز الإدخال", "short_name": "الإدخال", "url": "./?open=staff", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "لوحة الإدارة", "short_name": "الإدارة", "url": "./?open=admin", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
