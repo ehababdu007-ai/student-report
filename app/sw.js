@@ -1,5 +1,5 @@
 /* خدمة العمل: تحفظ واجهة التطبيق لتفتح فوراً، والمنصة نفسها تُحمّل دائماً من الإنترنت. */
-const CACHE = 'noor-app-v2';
+const CACHE = 'sanad-app-v3';
 const SHELL = [
   './',
   './index.html',
