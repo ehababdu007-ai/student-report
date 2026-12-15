@@ -1,5 +1,5 @@
 /* خدمة العمل: تحفظ واجهة التطبيق لتفتح فوراً، والمنصة نفسها تُحمّل دائماً من الإنترنت. */
-const CACHE = 'shehata-app-v1';
+const CACHE = 'noor-app-v2';
 const SHELL = [
   './',
   './index.html',
